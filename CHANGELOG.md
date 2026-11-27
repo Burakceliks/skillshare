@@ -1,5 +1,30 @@
 # Changelog
 
+## [0.34.0](https://github.com/runkids/skillshare/compare/v0.33.0...v0.34.0) (2026-11-27)
+
+
+### New Features
+
+* **plugin:** install Herdr mods and launchers with the herdr-app target ([#1068](https://github.com/runkids/skillshare/issues/1068)) ([02df95c](https://github.com/runkids/skillshare/commit/02df95c7d552facd7e9e5f572d3a0b6e9718ebd6))
+* **plugin:** place Herdr mod panels and act on plugins together ([#1074](https://github.com/runkids/skillshare/issues/1074)) ([1296b20](https://github.com/runkids/skillshare/commit/1296b209db4662fe37c1519d23952731f5e33f5b)), closes [#1068](https://github.com/runkids/skillshare/issues/1068)
+* **ui:** add background tints and surface options to the custom theme ([a08ca8d](https://github.com/runkids/skillshare/commit/a08ca8dc0278d851fc04c1e8b5380268e06d006e))
+* **ui:** show an Agent's MCP file and the extensions folder in the page ([#1071](https://github.com/runkids/skillshare/issues/1071)) ([73c31d3](https://github.com/runkids/skillshare/commit/73c31d3bc475778999a1f89c71bd710540b3288d)), closes [#1053](https://github.com/runkids/skillshare/issues/1053)
+* **ui:** show install options without an Advanced toggle ([9fb3de7](https://github.com/runkids/skillshare/commit/9fb3de7aa2dface8f7df893b3497c15335e6ae17))
+
+
+### Bug Fixes
+
+* **sync:** treat a target folder that is another tool's link as sync does ([#1072](https://github.com/runkids/skillshare/issues/1072)) ([1edc73b](https://github.com/runkids/skillshare/commit/1edc73b4340a488b17ea2f534ddc351d1684bbbc)), closes [#1070](https://github.com/runkids/skillshare/issues/1070)
+* **ui:** animate the in-sync targets list on the Sync page ([f320437](https://github.com/runkids/skillshare/commit/f320437f23efe869eec5d958e332a1fc09dc73ec))
+* **ui:** keep the frosted blur on menus in production builds ([8fb954b](https://github.com/runkids/skillshare/commit/8fb954bd48825699ccfd3a28197f5bc492ce8880))
+* **ui:** keep the theme preview's controls clear of round corners ([7fd2eaa](https://github.com/runkids/skillshare/commit/7fd2eaa68d348e5274d681934097afba3b20b368))
+* **ui:** let switches and picked states follow the custom primary colour ([3741a7b](https://github.com/runkids/skillshare/commit/3741a7bcce3dcb0563a5fae5e7eddbb3ba2cf1d6))
+* **ui:** line up the Targets list columns with their headers ([a48d505](https://github.com/runkids/skillshare/commit/a48d505db4360a1f88f9ea9b5709790f0e78c5c5))
+* **ui:** pin the theme preview without relayout on every frame ([52dd117](https://github.com/runkids/skillshare/commit/52dd11765d3e5c1b057301800610442a236595e9))
+* **ui:** quiet the selected-row tint in a dark custom theme ([40465e3](https://github.com/runkids/skillshare/commit/40465e3f2f37579c7a09c861d8d645bb07f3b7da))
+* **ui:** soften the dot texture on a dark page ([cbd8e7d](https://github.com/runkids/skillshare/commit/cbd8e7dee8cf60bdface6144f4f64cd0d82f0c31))
+* **ui:** soften the dot texture on a light page ([2b63826](https://github.com/runkids/skillshare/commit/2b638267beb44fa36f4962af23be8541804dafce))
+
 ## [0.33.0] - 2026-11-26
 
 ### New Features
